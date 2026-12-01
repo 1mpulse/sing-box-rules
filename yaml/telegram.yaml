@@ -29,6 +29,7 @@ payload:
   - DOMAIN-SUFFIX,tx.me
   - DOMAIN-SUFFIX,usercontent.dev
   - DOMAIN-SUFFIX,contest.com
+  - DOMAIN-SUFFIX,toncenter.com
 
   # IPs
   - IP-CIDR,5.28.195.0/24

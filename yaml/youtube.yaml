@@ -8,10 +8,8 @@ payload:
   - DOMAIN-SUFFIX,ytimg.com
   - DOMAIN-SUFFIX,ggpht.com
   - DOMAIN-SUFFIX,ggpht.cn
-  - DOMAIN-SUFFIX,googlevideo.com
   - DOMAIN-SUFFIX,wide-youtube.l.google.com
   - DOMAIN-SUFFIX,withyoutube.com
-  - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,youtube.ae
@@ -49,7 +47,6 @@ payload:
   - DOMAIN-SUFFIX,youtube.co.ve
   - DOMAIN-SUFFIX,youtube.co.za
   - DOMAIN-SUFFIX,youtube.co.zw
-  - DOMAIN-SUFFIX,youtube.com
   - DOMAIN-SUFFIX,youtube.com.ar
   - DOMAIN-SUFFIX,youtube.com.au
   - DOMAIN-SUFFIX,youtube.com.az
@@ -180,7 +177,8 @@ payload:
   - DOMAIN-SUFFIX,youtubekids.com
   - DOMAIN-SUFFIX,youtubemobilesupport.com
   - DOMAIN-SUFFIX,yt.be
-  - DOMAIN-SUFFIX,ytimg.com
+  - DOMAIN-SUFFIX,youtube
+  - DOMAIN,yt3.googleusercontent.com
 
   # IPs
   - IP-CIDR,46.134.0.0/16

@@ -22,12 +22,19 @@ payload:
   - DOMAIN-SUFFIX,jetbrains.team
   - DOMAIN-SUFFIX,datalore.io
   - DOMAIN-SUFFIX,kotlinlang.org
-  - DOMAIN,cdn.jetbrains.com
-  - DOMAIN,download-cdn.jetbrains.com.cn
   - DOMAIN-SUFFIX,jb.gg
   - DOMAIN-SUFFIX,youtrack.cloud
+  - DOMAIN-SUFFIX,jetbrains.cloud
+  - DOMAIN-SUFFIX,jetbrains.com.cn
+  - DOMAIN-SUFFIX,jetbrains.dev
+  - DOMAIN-SUFFIX,jetbrains.org
+  - DOMAIN-SUFFIX,jetbrains.ru
+  - DOMAIN-SUFFIX,kotl.in
+  - DOMAIN-SUFFIX,kotlinconf.com
+  - DOMAIN-SUFFIX,ktor.io
+  - DOMAIN-SUFFIX,myjetbrains.com
+  - DOMAIN-SUFFIX,talkingkotlin.com
 
   # JB AI
   - DOMAIN-SUFFIX,grazie.ai
-  - DOMAIN,grazie.aws.intellij.net
   - DOMAIN-SUFFIX,jetbrains.ai
